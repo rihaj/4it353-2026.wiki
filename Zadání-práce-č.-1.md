@@ -14,3 +14,25 @@ Práce se typicky zpracovává ve dvoučlenných týmech _(jeden ze studentů ob
  - Klient i server umí adekvátně vyřešit situaci, kdy se rozpadne síťové spojení.
  - Klient a server vzájemně komunikují prostřednictvím textového protokolu s kódováním UTF-8, nebo prostřednictvím serializace objektů _(lze využít nativní serializaci v Javě, nebo knihovny pro serializaci objektů do formátů typu JSON, XML, YAML, Protobuf apod.)_.
  - Komunikace mezi klientem a serverem probíhá obousměrně a nezávisle _(klient na server odesílá data informující o aktuálním tahu hráče, server klientovi odesílá data informující o tazích druhého hráče a případně dalších změnách stavu hry)_. Jinými slovy komunikaci není možné založit na principu request-response _(na kterém je postavený např. protokol HTTP)_, protože klient by se musel neustále aktivně ptát serveru, jestli se stav hry nějak nezměnil.
+
+# Co je třeba odevzdat
+
+## Zadání práce _(do **26. 4. 2026**)_
+Mělo by se jednat o dokument ve formátu PDF nebo MD obsahující:
+ - Výběr konkrétní hry a popis pravidel _(ideálně takový, aby o správném postupu ve hře nemohla být žádná pochybnost)_. Tento bod nepodceňte především v případě, kdy budete implementovat méně obvyklou hru.
+ - Základní návrh klientské aplikace _(stručný popis, jak bude aplikace fungovat, co všechno bude umožňovat a jak se bude ovládat)_, může být doplněný i grafickými návrhy obrazovek _(wireframy)_.
+ - Specifikaci komunikačního protokolu _(na takové úrovni detailu, aby dle něj bylo možné implementovat nového klienta nebo nový server, kteří budou fungovat s odpovídajícím protějškem, který odevzdáte)_.
+ - Rozdělení práce v týmu _(aby na obhajobě bylo jasné, kdo nese odpovědnost za konkrétní chyby :)_.
+
+## Kompletní projekt _(ve zkouškovém období)_
+Mělo by se jednat o archiv ve formátu ZIP nebo 7Z _(nebo nějaký jiný běžně používaný formát)_ obsahující:
+ - Adresář se všemi zdrojovými kódy _(ideálně projekt sestavovaný pomocí nástrojů Maven nebo Gradle)_. Pokud v rámci týmu budete verzovat zdrojové kódy pomocí nástroje Git, je možné odevzdat adresář obsahující [bare repository](https://git-scm.com/docs/git-clone#Documentation/git-clone.txt---bare) s celou historií.
+ - Adresář s připravenou aplikací klienta _(buď tzv. fat-JAR, nebo běžný spustitelný JAR archiv společně se všemi knihovnami, které aplikace potřebuje mít pro spuštění na classpath)_.
+ - Adresář s připravenou aplikací serveru _(buď tzv. fat-JAR, nebo běžný spustitelný JAR archiv společně se všemi knihovnami, které aplikace potřebuje mít pro spuštění na classpath)_.
+ - Základní uživatelskou dokumentaci obou aplikací ve formátu PDF nebo MD _(popis nastavení a ovládání klientské aplikace, popis konfiguračních parametrů serveru apod.)_. Je možné zde využít dokument se zadáním, zaktualizovat ho a doplnit potřebné informace.
+ - README soubor ve formátu TXT nebo MD se základním popisem projektu, především:
+   - Název hry
+   - Jména členů týmu
+   - Stručný návod na kompilaci, sestavení a spuštění celého projektu
+   - Seznam známých chyb, které se vám nepodařilo vyřešit
+   - Popis odchylek oproti původnímu zadání
