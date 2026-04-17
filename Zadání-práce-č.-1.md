@@ -36,3 +36,11 @@ Mělo by se jednat o archiv ve formátu ZIP nebo 7Z _(nebo nějaký jiný běžn
    - Stručný návod na kompilaci, sestavení a spuštění celého projektu
    - Seznam známých chyb, které se vám nepodařilo vyřešit
    - Popis odchylek oproti původnímu zadání
+
+# Požadavky na zdrojové kódy
+Zdrojové kódy obou aplikací musí splňovat typické podmínky, které studenti znají z povinných kurzů zaměřených na vývoj aplikací v Javě:
+ - V kódu budou dodržovány základní konvence a formátování, viz např. [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html).
+ - V kódu bude dokumentace ve formě javadocových komentářů. Měly by být stručně popsány všechny třídy a dále metody s netriviální logikou. V komentářích byste se měli zaměřit především na to, co nemusí být ze zdrojového kódu na první pohled patrné _(jak to celé funguje dohromady, jakou roli hrají jednotlivé třídy, proč jste se rozhodli určitý problém řešit právě takovýmto způsobem apod.)_.
+ - Kód by měl být zkontrolovaný pomocí vhodného nástroje pro statickou analýzu kódu _(základní záložka 'Problems' v IntelliJ Idea, SonarQube, Checkstyle, PMD, FindBugs apod.)_ a neměly by v něm být zbytečné nálezy, které na obhajobě nedokážete vysvětlit.
+
+V projektech nemusí být automatizované testy _(byť jsou samozřejmě vítané)_.
