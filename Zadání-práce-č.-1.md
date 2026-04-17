@@ -1,0 +1,15 @@
+První semestrální práce je projekt implementující síťovou hru minimálně pro dva hráče. Typickou volbou je nějaká jednoduchá tahová hra _(např. piškvorky, pexeso, lodě, člověče nezlob se, domino, různé karetní hry apod.)_. Je možné ale zvolit i složitější hry _(např. dáma, šachy nebo go)_, případně nějakou hru probíhající v reálném čase _(obvykle se jedná o různé variace na pong nebo arkádové střílečky typu asteroids nebo space invaders)_. Při dodržení níže uvedených podmínek ale můžete zvolit v zásadě libovolnou hru.
+
+Práce se typicky zpracovává ve dvoučlenných týmech _(jeden ze studentů obvykle vyvíjí klienta, druhý server)_. Pokud máte k týmovým pracím extrémní odpor, můžete práci vypracovat i individuálně, byť toto rozhodně nedoporučuji _(stručně řečeno, je to dvojnásobek práce, odpovědnost za veškeré chyby nesete sami a získat můžete stejné penzum bodů jako student pracující v týmu)_. Práci je možné vypracovat i ve tříčlenném týmu, v případě zájmu o tuto variantu **je nutné se předem dohodnout s vyučujícím** na podmínkách _(je nutné implementovat dostatečně složitou hru a některá rozšíření typu lobby, chat apod.)_.
+
+# Základní podmínky
+ - Hra je založená na architektuře klient-server, hráči hrají prostřednictvím klientů připojených k serveru, který zprostředkovává jejich komunikaci a řídí průběh her.
+ - Hra je minimálně pro dva hráče, kteří hrají proti sobě _(např. piškvorky)_. Hráčů ale může být i větší počet _(např. prší nebo žolíky)_.
+ - K serveru se může připojit větší počet klientů. Pokud jsou hrou např. piškvorky, k serveru může být najednou připojeno např. 11 klientů, z toho bude 10 hráčů hrát _(5 současně probíhajících her pro 2 hráče)_ a 1 hráč bude čekat na připojení dalšího klienta _(protihráče)_.
+ - Server bude nějakým způsobem párovat hráče pro hru. Hra může začít automaticky po připojení dostatečného počtu klientů. Nebo je možné implementovat nějakou formu lobby _(např. hráč se připojí a může ke hře vyzvat jiného hráče, ten může výzvu přijmout, nebo odmítnout apod.)_.
+ - Hráč si v klientovi před připojením k serveru zvolí své uživatelské jméno, které musí být jedinečné. Server umí vyřešit situaci, kdy se připojí hráč s uživatelským jménem, které je již obsazené.
+ - Klient má grafické uživatelské rozhraní _(implementované např. pomocí JavaFX, Swingu nebo podobného frameworku)_.
+ - Klient i server používají některý z běžných logovacích frameworků _(např. Logback nebo Log4J 2)_ a logují svůj provoz do souboru.
+ - Klient i server umožňují nastavit adresu a port pro síťovou komunikaci _(např. pomocí GUI nebo konfiguračního souboru)_. Jinými slovy adresa a port nebudou přímo ve zdrojovém kódu aplikací.
+ - Klient i server umí adekvátně vyřešit situaci, kdy se rozpadne síťové spojení.
+ - Klient a server vzájemně komunikují prostřednictvím textového protokolu s kódováním UTF-8, nebo prostřednictvím serializace objektů _(lze využít nativní serializaci v Javě, nebo knihovny pro serializaci objektů do formátů typu JSON, XML, YAML, Protobuf apod.)_.
