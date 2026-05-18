@@ -1,0 +1,19 @@
+# Odevzdání projektů
+ - Vše se odevzdává do odevzdáváren v InSISu.
+ - Pokud pracujete v týmu, výstupy do odevzdávárny odevzdá pouze jeden člen za celý tým.
+ - Zadání každého projektu je třeba odevzdat v požadovaném termínu _(síťovou hru do **26. 4. 2026**, databázovou aplikaci do **31. 5. 2026**)_.
+ - Kompletní projekty je třeba odevzdat ve zkouškovém období nejpozději **2 dny před termínem obhajoby do 9:00**, abych si projekt před obhajobou mohl projít. Tzn. pokud budete obhajovat např. ve čtvrtek, práci musíte odevzdat nejpozději v úterý ráno _(jedinou výjimkou jsou pondělní termíny, na které stačí odevzdání den předem, tedy v neděli ráno)_.
+
+# Přihlašování na obhajoby
+ - Každý z Vás se bude muset během zkouškového období zúčastnit obhajob obou projektů, na které se přihlašujete prostřednictvím InSISu.
+ - Pro obhajoby síťové hry jsou určeny termíny typu **malá obhajoba práce**. Pro obhajoby databázové aplikace jsou určeny termíny typu **velká obhajoba práce**.
+ - Pokud se jedná o obhajobu týmové práce, přihlásí se na termín obhajoby pouze jeden člen týmu, samotné obhajoby se ale zúčastní oba.
+ - Kromě prezenčních termínů ve škole máte k dispozici i on-line termíny, které budou probíhat prostřednictvím videohovoru přes MS Teams. Tyto termíny lze využít pouze pro obhajoby individuálních prací, týmové práce je možné obhajovat pouze na prezenčních termínech.
+ - Pokud se přihlásíte na on-line termín, je třeba, abyste během obhajoby měli k dispozici mikrofon, web-kameru a dostatečně rychlé a stabilní připojení k internetu. Mikrofon i web-kameru musíte mít zapnuté nepřetržitě během celé obhajoby, v MS Teams nesmíte mít aktivované žádné pozadí _(ani rozmazání pozadí)_ a v místnosti musíte být během obhajoby samozřejmě sami.
+
+# Průběh obhajoby
+ - Nejprve budete mít k dispozici 5 minut, abyste svou práci stručně představili _(k čemu aplikace slouží a jak funguje)_. Tuto část byste si měli připravit, abyste skutečně dokázali o práci pár minut souvisle mluvit.
+ - Následně aplikaci prakticky vyzkoušíme a ověříme, že vše funguje. Poté se podíváme na zdrojový kód, ke kterému budu mít otázky. Na otázky byste měli být schopní reagovat a vysvětlit co, proč a jak jste implementovali. Pokud budete obhajovat delší dobu po odevzdání, projděte si před obhajobou znovu svůj zdrojový kód, abyste se v něm orientovali _(na komentáře typu 'no já jsem to dělal(a) před dvěma týdny a už si to moc nepamatuji' opravdu nejsem zvědavý)_.
+ - Poté dostanete za úkol v aplikaci něco upravit - drobná změna nebo rozšíření cca na 20 - 30 min. práce. Tuto úpravu budete muset vypracovat přímo během obhajoby. Jakmile budete hotoví, změnu vyzkoušíme, projdeme změněný kód a určíme výsledné hodnocení.
+ - Na každém termínu obhajoby může být přihlášeno více studentů, kterým se budu věnovat postupně. Tzn. na začátku termínu mi práci představí první student _(tým)_, projdeme kód, dostane úkol, na kterém začne pracovat. V tu chvíli přejdu k druhému studentovi _(týmu)_, představí mi práci, projdeme kód, dostane úkol. V tu chvíli přejdu ke třetímu studentovi _(týmu)_ atd.
+ - Po přihlášení na termín v InSISu uvidíte svůj individuální začátek obhajoby. V tento čas byste na prezenčním termínu měli být v učebně a přihlášení k počítači, na on-line termínu byste měli být přihlášení k MS Teams se zprovozněným mikrofonem a web-kamerou a čekat, až Vás připojím do schůzky.
