@@ -12,16 +12,11 @@ Práce se typicky zpracovává individuálně, je ale možné ji vypracovat i v 
  - Aplikace používá některý z běžných logovacích frameworků _(např. Logback nebo Log4J 2)_ a loguje svůj provoz do souboru.
  - Aplikace umožňuje nastavit adresu, port, název databáze, uživatelské jméno a heslo pro připojení k databázi _(např. pomocí konfiguračního souboru, do kterého se budou zadávat odděleně nebo ve formě kompletního connection stringu)_. Jinými slovy tyto údaje nebudou přímo ve zdrojovém kódu aplikace.
  - Aplikace nesmí dovolit porušení integrity dat. Je přitom nutné počítat s tím, že k databázi může přistupovat více uživatelů současně, např. aplikace bude souběžně spuštěná na 2 počítačích nebo bude za běhu aplikace připojený také administrátor provádějící datové úpravy přímo v databázi.
- - Aplikace umí adekvátně vyřešit situace, kdy nelze navázat nebo se rozpadne síťové spojení s databází _(např. se k databázi nelze připojit již při startu aplikace, nebo je databáze při provedení některé operace nedostupná)_.
+ - Aplikace umí adekvátně vyřešit situace, kdy nelze navázat nebo se rozpadne síťové spojení s databází _(např. se k databázi nelze připojit již při startu aplikace, databáze je při provedení některé operace nedostupná nebo má velmi dlouhou odezvu)_.
 
-# Rozšířené podmínky pro dvoučlenný tým
+## Rozšířené podmínky pro dvoučlenný tým
  - Aplikace musí zahrnovat minimálně 6 entitních tříd.
  - Mezi entitními třídami musí být minimálně 1 vztah 1:n a dále minimálně 1 vztah m:n nebo dědičnost.
-
-
-
-
-
 
 # Co je třeba odevzdat
 
@@ -35,11 +30,13 @@ Mělo by se jednat o dokument ve formátu PDF nebo MD obsahující:
 Mělo by se jednat o archiv ve formátu ZIP nebo 7Z _(nebo nějaký jiný běžně používaný formát)_ obsahující:
  - Adresář se všemi zdrojovými kódy _(ideálně projekt sestavovaný pomocí nástrojů Maven nebo Gradle)_. Pokud při vývoji budete verzovat zdrojové kódy pomocí nástroje Git, je možné odevzdat adresář obsahující [bare repository](https://git-scm.com/docs/git-clone#Documentation/git-clone.txt---bare) s celou historií.
  - Adresář s připravenou aplikací _(buď tzv. fat-JAR, nebo běžný spustitelný JAR archiv společně se všemi knihovnami, které aplikace potřebuje mít pro spuštění na classpath)_.
+ - SQL skript pro přípravu databáze _(založení tabulek a dalších objektů)_, který je třeba aplikovat před prvním spuštěním.
  - Základní uživatelskou dokumentaci aplikace ve formátu PDF nebo MD _(popis nastavení a ovládání aplikace, popis konfiguračních parametrů apod.)_. Je možné zde využít dokument se zadáním, zaktualizovat ho a doplnit potřebné informace.
  - README soubor ve formátu TXT nebo MD se základním popisem projektu, především:
    - Název aplikace
    - Jméno autora _(jména členů týmu)_
    - Stručný návod na kompilaci, sestavení a spuštění celého projektu
+   - Název a verzi relační databáze, kterou aplikace podporuje
    - Seznam známých chyb, které se vám nepodařilo vyřešit
    - Popis odchylek oproti původnímu zadání
 
