@@ -17,3 +17,27 @@
  - Poté dostanete za úkol v aplikaci něco upravit - drobná změna nebo rozšíření cca na 20 - 30 min. práce. Tuto úpravu budete muset vypracovat přímo během obhajoby. Jakmile budete hotoví, změnu vyzkoušíme, projdeme změněný kód a určíme výsledné hodnocení.
  - Na každém termínu obhajoby může být přihlášeno více studentů, kterým se budu věnovat postupně. Tzn. na začátku termínu mi práci představí první student _(tým)_, projdeme kód, dostane úkol, na kterém začne pracovat. V tu chvíli přejdu k druhému studentovi _(týmu)_, představí mi práci, projdeme kód, dostane úkol. V tu chvíli přejdu ke třetímu studentovi _(týmu)_ atd.
  - Po přihlášení na termín v InSISu uvidíte svůj individuální začátek obhajoby. V tento čas byste na prezenčním termínu měli být v učebně a přihlášení k počítači, na on-line termínu byste měli být přihlášení k MS Teams se zprovozněným mikrofonem a web-kamerou a čekat, až Vás připojím do schůzky.
+
+# Hodnocení
+ - Hodnocení je založené na stejném principu jako hodnocení závěrečné adventury na kurzu 4IT101, tzn. máte k dispozici určité penzum bodů, ze kterého se odečítá za nedostatky.
+ - Za každý z projektů můžete získat celkem 50 bodů _(10 bodů za zadání a 40 bodů za hotový projekt)_.
+ - Bodové penalizace jsou uvedené a následující tabulce:
+
+| Nedostatek  | Bodová srážka |
+| ------------- | ------------- |
+| Zpoždění při odevzdání zadání projektu | 2 b. za každý započatý týden |
+| Chybějící javadocové komentáře | 1 - 10 b. |
+| Nedodržování konvencí pro psaní kódu | 1 - 10 b. |
+| Chybějící nebo nekompletní uživatelská příručka | 1 - 10 b. |
+| Chybějící nebo nefunkční spustitelný JAR archiv | 10 b. |
+| Chybějící logování | 15 b. |
+| Nepoužití ORM frameworku implementujícího JPA _(pouze práce č. 2)_ | 20 b. |
+| Aplikace dovoluje porušit integritu dat _(pouze práce č. 2)_ | 10 b. |
+| Aplikace nesplňuje podmínky specifikované v požadavcích zde na wiki | 5 b. za každý nesplněný požadavek |
+| Drobné chyby ve funkčnosti | 1 - 20 b. |
+| Neschopnost vysvětlit během obhajoby jakoukoliv část kódu | 1 - 40 b. |
+
+
+
+
+
