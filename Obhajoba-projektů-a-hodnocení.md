@@ -7,7 +7,8 @@
 # Přihlašování na obhajoby
  - Každý z Vás se bude muset během zkouškového období zúčastnit obhajob obou projektů, na které se přihlašujete prostřednictvím InSISu.
  - Pro obhajoby síťové hry jsou určeny termíny typu **malá obhajoba práce**. Pro obhajoby databázové aplikace jsou určeny termíny typu **velká obhajoba práce**.
- - Pokud se jedná o obhajobu týmové práce, přihlásí se na termín obhajoby pouze jeden člen týmu, samotné obhajoby se ale zúčastní oba.
+ - Obhajoby obou prací lze absolvovat najednou, musíte se ale přihlásit na oba termíny ve stejný den.
+ - Pokud se jedná o obhajobu týmové práce, přihlásí se na termín obhajoby pouze jeden člen týmu, samotné obhajoby se ale zúčastní všichni členové.
  - Kromě prezenčních termínů ve škole máte k dispozici i on-line termíny, které budou probíhat prostřednictvím videohovoru přes MS Teams. Tyto termíny lze využít pouze pro obhajoby individuálních prací, týmové práce je možné obhajovat pouze na prezenčních termínech.
  - Pokud se přihlásíte na on-line termín, je třeba, abyste během obhajoby měli k dispozici mikrofon, web-kameru a dostatečně rychlé a stabilní připojení k internetu. Mikrofon i web-kameru musíte mít zapnuté nepřetržitě během celé obhajoby, v MS Teams nesmíte mít aktivované žádné pozadí _(ani rozmazání pozadí)_ a v místnosti musíte být během obhajoby samozřejmě sami.
 
