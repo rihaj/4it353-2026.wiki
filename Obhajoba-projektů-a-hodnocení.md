@@ -2,7 +2,7 @@
  - Vše se odevzdává do odevzdáváren v InSISu.
  - Pokud pracujete v týmu, výstupy do odevzdávárny odevzdá pouze jeden člen za celý tým.
  - Zadání každého projektu je třeba odevzdat v požadovaném termínu _(síťovou hru do **26. 4. 2026**, databázovou aplikaci do **31. 5. 2026**)_.
- - Kompletní projekty je třeba odevzdat ve zkouškovém období nejpozději **2 dny před termínem obhajoby do 9:00**, abych si projekt před obhajobou mohl projít. Tzn. pokud budete obhajovat např. ve čtvrtek, práci musíte odevzdat nejpozději v úterý ráno _(jedinou výjimkou jsou pondělní termíny, na které stačí odevzdání den předem, tedy v neděli ráno)_.
+ - Kompletní projekty je třeba odevzdat ve zkouškovém období nejpozději **2 dny před termínem obhajoby do 12:00**, abych si projekt před obhajobou mohl projít. Tzn. pokud budete obhajovat např. ve čtvrtek, práci musíte odevzdat nejpozději v úterý v poledne _(jedinou výjimkou jsou pondělní termíny, na které stačí odevzdání den předem, tedy v neděli v poledne)_.
 
 # Přihlašování na obhajoby
  - Každý z Vás se bude muset během zkouškového období zúčastnit obhajob obou projektů, na které se přihlašujete prostřednictvím InSISu.
@@ -36,8 +36,3 @@
 | Aplikace nesplňuje podmínky specifikované v požadavcích zde na wiki | 5 b. za každý nesplněný požadavek |
 | Drobné chyby ve funkčnosti | 1 - 20 b. |
 | Neschopnost vysvětlit během obhajoby jakoukoliv část kódu | 1 - 40 b. |
-
-
-
-
-
